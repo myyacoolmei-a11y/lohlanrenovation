@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>泥作工程｜樂嵐 LOHLAN</title>
+  <style>
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:#1e1e1e;font:15px/1.8 'Helvetica Neue',Arial,'PingFang TC','Noto Sans TC',sans-serif}
+    a{text-decoration:none;color:inherit}
+    img{display:block;max-width:100%}
+    .wrap{width:min(1200px,90vw);margin:0 auto}
+    header{padding:28px 0 22px;border-bottom:1px solid #e7e7e7}
+    .header-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+    .brand{display:flex;gap:18px;align-items:flex-start}
+    .brand img{width:70px;height:auto}
+    .brand-text{font-size:11px;letter-spacing:4px;line-height:1.5;padding-top:6px}
+    nav{display:flex;gap:28px;font-size:13px}
+    nav a:hover,.back:hover{color:#7e7e7e}
+    .back{display:inline-block;margin:22px 0 14px;font-size:12px;letter-spacing:1px;color:#666}
+    .hero{display:grid;grid-template-columns:1.25fr .85fr;gap:34px;align-items:end;margin:8px 0 70px}
+    .hero-media img{aspect-ratio: 16 / 11;object-fit:cover;width:100%}
+    .eyebrow{font-size:11px;letter-spacing:2px;color:#777;margin-bottom:10px}
+    h1{font-size:clamp(34px,5vw,74px);font-weight:300;line-height:1.05;letter-spacing:-1px;margin:0 0 18px}
+    .lead{font-size:16px;color:#444;margin:0 0 22px;max-width:34em}
+    .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+    .meta div{padding-top:12px;border-top:1px solid #1e1e1e}
+    .meta small{display:block;color:#777;font-size:11px;letter-spacing:1px;margin-bottom:6px}
+    .section{padding:0 0 78px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;border-bottom:1px solid #e7e7e7;padding-bottom:15px;margin-bottom:24px}
+    .section-head h2{margin:0;font-size:34px;font-weight:300;letter-spacing:-.5px}
+    .section-head span{font-size:12px;color:#777;letter-spacing:2px}
+    .overview{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+    .overview p{margin:0;color:#474747}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .chips span{display:inline-block;padding:8px 14px;border:1px solid #d9d9d9;font-size:13px}
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{padding:22px 18px;border:1px solid #e8e8e8;min-height:168px}
+    .card b{display:block;font-size:17px;font-weight:500;margin-bottom:8px}
+    .card p{margin:0;color:#666;font-size:13px}
+    .process-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .step{border:1px solid #ececec;background:#fff}
+    .step img{width:100%;aspect-ratio:4/3;object-fit:cover}
+    .step-body{padding:18px}
+    .num{font-size:12px;color:#999;letter-spacing:2px;margin-bottom:8px}
+    .step h3{margin:0 0 8px;font-size:22px;font-weight:400}
+    .step p{margin:0;color:#666}
+    .notes{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .note{padding:22px;border:1px solid #ececec}
+    .note h3{margin:0 0 12px;font-size:22px;font-weight:400}
+    .note ul{margin:0;padding-left:18px;color:#555}
+    .note li+li{margin-top:8px}
+    .gallery{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:18px}
+    .gallery img{width:100%;height:100%;object-fit:cover}
+    .gallery .big{grid-row:span 2;aspect-ratio:4/5}
+    .gallery .small{aspect-ratio:4/3}
+    .cta{padding:34px;border:1px solid #111;display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap}
+    .cta h3{margin:0 0 8px;font-size:32px;font-weight:300}
+    .cta p{margin:0;color:#555;max-width:36em}
+    .cta a{display:inline-block;border:1px solid #111;padding:13px 18px;font-size:14px;letter-spacing:1px}
+    footer{padding:40px 0 54px;color:#666;font-size:13px}
+    @media (max-width:900px){
+      .hero,.overview,.notes{grid-template-columns:1fr}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:1fr 1fr}
+      .gallery .big{grid-column:1 / -1;grid-row:auto;aspect-ratio:16/10}
+    }
+    @media (max-width:680px){
+      .wrap{width:min(92vw,1200px)}
+      .header-inner{flex-wrap:wrap}
+      nav{gap:18px;font-size:12px;flex-wrap:wrap}
+      .brand img{width:60px}
+      .meta,.process-grid,.services,.gallery{grid-template-columns:1fr}
+      .gallery .big,.gallery .small{aspect-ratio:4/3}
+      h1{font-size:42px}
+      .section-head h2{font-size:28px}
+      .cta{padding:24px}
+      .cta h3{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html#projects">
+        <img src="assets/logo.png" alt="樂嵐 logo" />
+        <div class="brand-text">LOHLAN<br>CONSTRUCTION</div>
+      </a>
+      <nav>
+        <a href="index.html#projects">Projects 工程案例</a>
+        <a href="index.html#about">About 關於</a>
+        <a href="index.html#contact">Contact 聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <a class="back" href="index.html#projects">← BACK TO PROJECTS</a>
+
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/masonry-hero.jpg" alt="泥作工程施工示意" />
+      </div>
+      <div class="hero-copy">
+        <div class="eyebrow">01 / SERVICE PAGE</div>
+        <h1>泥作工程</h1>
+        <p class="lead">從基底處理、牆面整平，到抹灰修補與表面收整，泥作是裝修工程的基礎工序之一。看似樸實，卻直接影響後續防水、油漆、磁磚與整體空間品質。</p>
+        <div class="meta">
+          <div><small>SERVICE</small>牆面粉光・修補整平</div>
+          <div><small>METHOD</small>基底處理・抹灰施工</div>
+          <div><small>QUALITY</small>平整度・收邊細節</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Overview</h2><span>工程介紹</span>
+      </div>
+      <div class="overview">
+        <div>
+          <p>泥作工程涵蓋室內外牆面、局部修補、粗底與細底整平、砌磚、打底、粉光等施作內容。樂嵐會依現場條件、後續工種需求與空間用途，安排適合的施工做法與材料搭配，確保整體基礎穩定、表面平順、後續工序銜接順利。</p>
+        </div>
+        <div>
+          <p>對業主來說，泥作不只是把牆面抹平，更關係到陰陽角、牆面平整度、修補接縫、收邊品質，以及後續磁磚貼附、油漆附著與空間完成度。看不懂工法沒關係，但現場細節會說話。</p>
+          <div class="chips">
+            <span>牆面粉光</span><span>基底整平</span><span>局部修補</span><span>砌磚隔間</span><span>磁磚打底</span><span>收邊修整</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Services</h2><span>施工服務</span>
+      </div>
+      <div class="services">
+        <div class="card"><b>牆面打底整平</b><p>依現場牆面狀況進行粗底修補、整平與找直，讓後續塗裝或貼附更穩定。</p></div>
+        <div class="card"><b>抹灰粉光施作</b><p>使用水泥砂漿進行牆面或局部區域抹灰，強化牆體表面平整度與結構完整性。</p></div>
+        <div class="card"><b>磚牆與局部修補</b><p>針對拆改後牆體、開孔處、裂縫或損傷表面進行補砌、修復與收整。</p></div>
+        <div class="card"><b>後續工種銜接</b><p>依磁磚、油漆、防水或系統施作需求調整基底條件，降低後續返工風險。</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Construction Process</h2><span>施工流程</span>
+      </div>
+      <div class="process-grid">
+        <article class="step">
+          <img src="assets/masonry-step1.jpg" alt="基底檢查與清理" />
+          <div class="step-body">
+            <div class="num">STEP 01</div>
+            <h3>現場檢查與基底處理</h3>
+            <p>確認牆面狀況、剔除鬆動層、清理粉塵與雜質，依需要做灑水潤濕或界面處理，為後續施作打好基礎。</p>
+          </div>
+        </article>
+        <article class="step">
+          <img src="assets/masonry-step2.jpg" alt="泥作抹灰施工" />
+          <div class="step-body">
+            <div class="num">STEP 02</div>
+            <h3>砂漿備料與抹灰施工</h3>
+            <p>依施工需求調配砂漿比例，分層上料並使用鏝刀抹平，注意厚薄均勻、牆角收邊與整體垂直平整。</p>
+          </div>
+        </article>
+        <article class="step">
+          <img src="assets/masonry-step3.jpg" alt="表面修整與壓實" />
+          <div class="step-body">
+            <div class="num">STEP 03</div>
+            <h3>表面修整與細部收邊</h3>
+            <p>針對表面紋理、接縫、陰陽角與邊角進行修整與壓實，讓牆面更平順，提升整體完成度與後續工種銜接性。</p>
+          </div>
+        </article>
+        <article class="step">
+          <img src="assets/masonry-step2.jpg" alt="完工檢查" />
+          <div class="step-body">
+            <div class="num">STEP 04</div>
+            <h3>品質檢查與養護確認</h3>
+            <p>完工後確認牆面平整度、垂直度與收邊細節，並依工法需求進行基本養護，降低龜裂與空鼓風險。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Material & Quality</h2><span>材料與品質重點</span>
+      </div>
+      <div class="notes">
+        <div class="note">
+          <h3>常見材料與工法</h3>
+          <ul>
+            <li>水泥、砂、界面黏著材依現場需求搭配使用。</li>
+            <li>依牆體材質與後續用途，選擇不同厚度與施工層次。</li>
+            <li>需要時可加入補強網、防裂處理或角條收邊。</li>
+            <li>施工前後的清潔、潤濕與養護都會影響成品品質。</li>
+          </ul>
+        </div>
+        <div class="note">
+          <h3>品質控管與驗收重點</h3>
+          <ul>
+            <li>牆面平整度、垂直度與陰陽角是否順直。</li>
+            <li>表面是否有明顯龜裂、空鼓、脫層或高低差。</li>
+            <li>開口、轉角、管線周邊等細節是否完整收邊。</li>
+            <li>是否能順利銜接後續磁磚、油漆或其他裝修工項。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Gallery</h2><span>施工示意</span>
+      </div>
+      <div class="gallery">
+        <img class="big" src="assets/masonry-hero.jpg" alt="泥作施工特寫" />
+        <img class="small" src="assets/masonry-step1.jpg" alt="泥作施工流程" />
+        <img class="small" src="assets/masonry-step2.jpg" alt="泥作牆面整平" />
+        <img class="small" src="assets/masonry-step3.jpg" alt="泥作細部修整" />
+        <img class="small" src="assets/masonry-step2.jpg" alt="泥作品質檢查" />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="cta">
+        <div>
+          <h3>需要泥作工程評估？</h3>
+          <p>樂嵐可協助住宅、店面、辦公室與各類裝修工程的泥作施工安排。可先現場勘查，再依需求提供工程建議與報價。<br>以上頁面為施工服務示意與專業介紹，實際工法將依現場條件調整。</p>
+        </div>
+        <a href="tel:0910653787">立即洽詢 0910-653-787</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">LOHLAN 樂嵐工程 ｜ 泥作工程服務頁示範</div>
+  </footer>
+</body>
+</html>

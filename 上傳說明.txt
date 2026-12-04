@@ -1,0 +1,1 @@
+解壓後將 15 個 HTML 檔案全部上傳 GitHub 專案根目錄，覆蓋 index.html 與 masonry.html。不要刪除原 assets 或 projects.js。已使用既有 assets/*.png 封面與泥作照片；13 頁流程為內嵌 SVG 概念圖解，無須另上傳圖片。

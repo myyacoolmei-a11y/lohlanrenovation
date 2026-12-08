@@ -1,1 +1,4 @@
-樂嵐 V4 更新包：解壓縮後將內容合併覆蓋 GitHub 專案根目錄。原本 assets/logo.png 等舊圖請保留，勿刪除。原有 projects.js 若已新增實際案例，請勿覆蓋；此包不包含 projects.js，以保留線上資料。需求單僅在瀏覽器整理及複製，不會自動傳送或儲存，客戶需自行貼到 LINE。網站為示意情境而非實績，保固與服務範圍依雙方約定。
+樂嵐 V6 SEO 基礎版
+解壓縮後將所有內容合併覆蓋 GitHub 專案根目錄。保留既有 assets/logo.png 與 projects.js（案例資料），不可先刪除原檔。
+Google Search Console：新增網址前置字元資源 https://myyacoolmei-a11y.github.io/lohlanrenovation/，依 Google 提供的方法驗證所有權，提交 sitemap.xml。
+目前尚未驗證收錄及排名。GitHub Pages 專案子路徑無法控制主機根目錄 robots.txt，故不新增無效的子路徑 robots.txt。

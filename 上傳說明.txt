@@ -1,3 +1,6 @@
-樂嵐官網更新包｜2026-12-08
-解壓縮後將所有檔案拖曳至原 GitHub 專案根目錄，合併 assets 資料夾。請勿刪除原始 assets（保留 logo.png、masonry-hero.jpg、masonry-step2.jpg 等原始圖片）。
-包含首頁、14 個工程頁、projects.js、20 張 WebP 圖片。
+樂嵐官網更新包｜新增固定報價諮詢與 LINE 官方帳號
+解壓縮後，將全部內容上傳至原 GitHub 專案根目錄合併覆蓋。不要刪除原 assets（保留 logo.png、masonry-hero.jpg、masonry-step2.jpg）。
+首頁及14個工程頁均新增固定頂部聯絡列與右下角聯絡按鈕。
+電話：0910-653-787
+LINE：@807whrnf
+保留上一版圖片優化。

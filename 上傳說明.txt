@@ -1,1 +1,3 @@
-解壓後將 15 個 HTML 檔案全部上傳 GitHub 專案根目錄，覆蓋 index.html 與 masonry.html。不要刪除原 assets 或 projects.js。已使用既有 assets/*.png 封面與泥作照片；13 頁流程為內嵌 SVG 概念圖解，無須另上傳圖片。
+樂嵐官網更新包｜2026-12-08
+解壓縮後將所有檔案拖曳至原 GitHub 專案根目錄，合併 assets 資料夾。請勿刪除原始 assets（保留 logo.png、masonry-hero.jpg、masonry-step2.jpg 等原始圖片）。
+包含首頁、14 個工程頁、projects.js、20 張 WebP 圖片。
